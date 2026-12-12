@@ -141,6 +141,7 @@ What can you expect to see here?
 * [Yelp Kafka-Utils](https://github.com/Yelp/kafka-utils)
 * [Cerner Common Kafka utilities](https://github.com/cerner/common-kafka)
 * [connectctl - manage kafka connect connectors easily](https://github.com/90poe/connectctl)
+* [OpenBroker](https://github.com/sudoitir/openbroker) - Framework-free Java API with JDBC-style drivers to inspect and operate Apache Kafka, RabbitMQ and ActiveMQ Artemis, each proven by a conformance kit against a real broker.
 
 ### Monitoring
 * [Kafka Offset Exporter](https://github.com/echojc/kafka-offset-exporter)
@@ -221,6 +222,7 @@ What can you expect to see here?
 * [Kafka Streams Topology Sketch Diagram Visualization](https://github.com/zz85/kafka-streams-viz)
 * [Web based GUI](https://github.com/provectus/kafka-ui)
 * [LibreDB Studio - web-based multi-database IDE with a read-only Kafka browser for topics, consumer group lag, brokers and messages by offset or timestamp](https://github.com/libredb/libredb-studio)
+* [Rahdar](https://github.com/sudoitir/rahdar) - Operations console for Apache Kafka, RabbitMQ and ActiveMQ Artemis clusters, with consumer lag shown as an estimate, previews before destructive actions and an approval gate for people and AI assistants.
 
 ## Deployment
 
