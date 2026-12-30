@@ -238,6 +238,7 @@ What can you expect to see here?
 * [hermes](https://github.com/allegro/hermes)
 * [IBMStreams](https://github.com/IBMStreams/streamsx.kafka)
 * [Brooklin](https://github.com/linkedin/brooklin)
+* [Filament](https://github.com/galaxy-io/filament) - Open source data replication engine with Kafka source and sink connectors, alongside database change data capture and many other sources and sinks. Checkpointed, resumable runs, deployable on Kubernetes with its Helm chart.
 
 ## Alternative Implementations
 
